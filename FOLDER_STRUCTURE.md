@@ -3,6 +3,7 @@
 ```text
 risnandi-commits/StatisticalCalculator/main/
 ├── Calculator.jsx
+├── index.css
 ├── index.html
 ├── LICENSE
 ├── main.jsx
