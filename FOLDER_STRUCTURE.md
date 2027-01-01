@@ -4,5 +4,6 @@
 risnandi-commits/StatisticalCalculator/main/
 ├── Calculator.jsx
 ├── LICENSE
+├── package.json
 └── README.md
 ```
