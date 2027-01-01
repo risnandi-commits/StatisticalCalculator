@@ -5,6 +5,7 @@ risnandi-commits/StatisticalCalculator/main/
 ├── Calculator.jsx
 ├── index.html
 ├── LICENSE
+├── main.jsx
 ├── package.json
 ├── README.md
 └── vit.config.js
