@@ -1,6 +1,3 @@
-```react
-import React, { useState, useEffect } from 'react';
-
 export default function App() {
   const [currentInput, setCurrentInput] = useState('');
   const [dataset, setDataset] = useState([]);
@@ -87,7 +84,7 @@ export default function App() {
     });
     const modes = Object.keys(counts).filter((num) => counts[num] === maxCount);
     setHistory('Modus (Nilai Sering Muncul)');
-    setResult(modes.join(', '));
+    setResult(maxCount === 1 ? 'Tidak ada modus' : modes.join(', '));
   };
 
   const calcVariance = () => {
@@ -200,4 +197,3 @@ export default function App() {
   );
 }
 
-```
