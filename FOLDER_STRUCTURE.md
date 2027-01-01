@@ -2,6 +2,7 @@
 
 ```text
 risnandi-commits/StatisticalCalculator/main/
+├── .gitignore
 ├── Calculator.jsx
 ├── index.css
 ├── index.html
