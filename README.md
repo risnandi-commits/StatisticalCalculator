@@ -53,7 +53,7 @@ cd StatisticalCalculator
 npm install
 
 # Start the development server
-npm start
+npm ru
 ```
 
 ### 🐧 Linux (Ubuntu/Debian based)
