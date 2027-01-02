@@ -52,7 +52,8 @@ cd StatisticalCalculator
 # Install project dependencies
 npm install
 
-evn
+# Start the development server
+npm run d
 ```
 
 ### 🐧 Linux (Ubuntu/Debian based)
