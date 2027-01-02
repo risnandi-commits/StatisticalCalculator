@@ -72,7 +72,7 @@ cd StatisticalCalculator
 npm install
 
 # Start the development server
-npm run
+npm run dev
 ```
 
 ### 💻 Windows (Command Prompt / CMD)
