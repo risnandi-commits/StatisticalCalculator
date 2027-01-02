@@ -41,7 +41,7 @@ Choose the setup guide based on your operating system environment:
 ```bash
 # Update system and install Git + Node.js
 pkg update && pkg upgrade -y
-pkg install git nodejs -y
+pkg install git nodejs -y⁵
 
 # Clone the repository
 git clone https://github.com/risnandi-commits/StatisticalCalculator
