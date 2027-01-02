@@ -52,7 +52,7 @@ cd StatisticalCalculator
 # Install project dependencies
 npm install
 
-evnpm run d
+evn
 ```
 
 ### 🐧 Linux (Ubuntu/Debian based)
