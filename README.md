@@ -87,7 +87,7 @@ cd StatisticalCalculator
 npm install
 
 :: 4. Start the development server
-npm start
+npm run dev
 ```
 ## 📜 License
 This project is open-source and available under the MIT License. Feel free to fork, modify, and use it in your own projects!
